@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "51820262226",
+    "project_id": "ostad-note-app",
+    "storage_bucket": "ostad-note-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:51820262226:android:cf1b1ff0dd433d4a80008b",
+        "android_client_info": {
+          "package_name": "com.example.assignment_note_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWlNKs9TcJcAuoSzMUV_SCi7vXMyoBkSQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
